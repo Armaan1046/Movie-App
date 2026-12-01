@@ -7,7 +7,7 @@ const App=()=>{
   const[loading,setLoading]=useState(false);
   async function searchMovie(e){
     e.preventDefault();
-    let apikey="1cca0c72"
+    let apikey="eba47f95"
     let url=`https://www.omdbapi.com/?apikey=${apikey}&s=${encodeURIComponent(search)}`
     try{
       setLoading(true);
